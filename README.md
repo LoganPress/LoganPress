@@ -1,6 +1,4 @@
-### Welcome!
 
-I am a Computer Science student who is passionate about tackling complex issues and building accessible solutions that help everyone. I've worked on various projects and in several different roles. You can learn more about some of these on my [personal website](https://www.loganpress.com).
 
 <!--
 ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
